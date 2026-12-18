@@ -1,0 +1,16 @@
+---
+- name: Collect System information
+  hosts: homelab
+  gather_facts: true
+
+  tasks:
+    - name: Display node information
+      ansible.builtin.debug:
+        msg: >-
+          Hostname={{ ansible_hostname }},
+          OS={{ ansible_distribution }} {{ ansible_distribution_version }},
+          Kernel={{ ansible_kernel }},
+          Architecture={{ ansible_architecture }},
+          CPUs={{ ansible_processor_vcpus }},
+          RAM={{ ansible_memtotal_mb }} MiB,
+          IPv4={{ ansible_default_ipv4.address | default('unavailable') }}
