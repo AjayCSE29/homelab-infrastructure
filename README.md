@@ -64,8 +64,8 @@ M1 - Infrastructure Foundation
 - [x] SSH connectivity
 - [x] Ansible installed on primary node
 - [x] Ansible connectivity to secondary node
-- [ ] Infrastructure repository deployment
-- [ ] Initial automated system audit
+- [X] Infrastructure repository deployment
+- [X] Initial automated system audit
 
 ## Documentation
 
